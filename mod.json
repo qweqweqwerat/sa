@@ -1,0 +1,9 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "myname.mute-at-percent",
+  "name": "Mute At Percent",
+  "version": "v1.0.0",
+  "developer": "myname",
+  "description": "Deafens Discord (Ctrl+9) at your chosen percent, set per level in the pause menu."
+}
